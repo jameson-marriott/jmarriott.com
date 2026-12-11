@@ -77,3 +77,7 @@ disqusShortname = "jmarriott"
   to = "https://jameson-marriott.shinyapps.io/WCQI-2022"
   status = 301
   force = false
+
+# config.toml (so that html renders in posts)
+[markup.goldmark.renderer]
+  unsafe = true
