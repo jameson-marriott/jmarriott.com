@@ -1,11 +1,18 @@
+[build]
+  command = "hugo"
+  publish = "public"
+
+[context.production.environment]
+  HUGO_VERSION = "0.92.0"
+
 [[redirects]]
   from = "/WCQI"
   to = "https://jameson-marriott.shinyapps.io/WCQI-2022"
   status = 301
   force = false
   
-  [[redirects]]
-  from = "/wcqi"
-  to = "https://jameson-marriott.shinyapps.io/WCQI-2022"
-  status = 301
-  force = false
+[[redirects]]
+from = "/wcqi"
+to = "https://jameson-marriott.shinyapps.io/WCQI-2022"
+status = 301
+force = false
