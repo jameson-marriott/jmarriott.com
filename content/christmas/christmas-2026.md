@@ -47,7 +47,7 @@ draft = false
 
 <img src="https://jmarriott.com/images/dell2026.jpg" alt="Dell 2026 Christmas Picture" class = "float-left" style = "padding-right: 2%" width="30%" height="auto"/>
 
-**Dell (2)**: pirate pants patron, no is his favorite word-er, Spooky Pookie, family photobook reader, mosquito bite Quasimodo 2.0, stink-eye giver, newest motion sickens developer, fox blanket wearer 
+**Dell (2)**: pirate pants patron, no is his favorite word-er, Spooky Pookie, family photobook reader, mosquito bite Quasimodo 2.0, stink-eye giver, newest motion sickness developer, fox blanket wearer 
 
 <div style = "clear:both"></div>
 
